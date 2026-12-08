@@ -38,4 +38,4 @@ Também são aceitos títulos, parágrafos, listas, citações, links, imagens (
 
 ## Geração e publicação
 
-O fluxo do GitHub Pages executa `update.py` e gera `dados/catalogo-tablatura.js` antes da publicação. Localmente, `update.py` atualiza o catálogo; a tarefa do VS Code observa Markdown e imagens ao abrir o projeto. Também é possível executar `python update.py` manualmente ou `python update.py --watch` para acompanhar alterações. Depois de uma atualização, recarregue a página. A pasta `tablatura/` fica reservada às publicações Markdown; o catálogo gerado fica fora dela e não deve ser editado.
+O fluxo do GitHub Pages executa `update.py` e gera `dados/indice-tablatura.js` antes da publicação. Localmente, `update.py` atualiza o índice; a tarefa do VS Code observa Markdown e imagens ao abrir o projeto. Também é possível executar `python update.py` manualmente ou `python update.py --watch` para acompanhar alterações. Depois de uma atualização, recarregue a página. A pasta `tablatura/` fica reservada às publicações Markdown; o índice gerado fica fora dela e não deve ser editado.

@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 TABLATURAS = ROOT / "tablatura"
-SAIDA = ROOT / "dados" / "catalogo-tablatura.js"
+SAIDA = ROOT / "dados" / "indice-tablatura.js"
 EXTENSOES_IMAGEM = (".webp", ".png", ".jpg", ".jpeg")
 PADRAO_BLOCO = re.compile(
     r"```(?:harmonica|harmonicac|harmonicag|harmonicaa)\s*\r?\n(.*?)\r?\n```",

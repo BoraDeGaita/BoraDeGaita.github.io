@@ -16,7 +16,7 @@ dist/
 coverage/
 _site/
 *.log
-dados/catalogo-tablatura.js
+dados/indice-tablatura.js
 
 # Configurações locais e segredos
 .env

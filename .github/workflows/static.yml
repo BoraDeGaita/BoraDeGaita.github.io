@@ -44,9 +44,9 @@ jobs:
           mkdir -p _site/dados
           cp index.html estilo.css app.js modelo_musical.js logo.png _site/
           cp -R tablatura _site/
-          cp dados/catalogo-tablatura.js _site/dados/
-          test -s _site/dados/catalogo-tablatura.js
-          echo "Publicações no catálogo: $(grep -o '"id"' _site/dados/catalogo-tablatura.js | wc -l)"
+          cp dados/indice-tablatura.js _site/dados/
+          test -s _site/dados/indice-tablatura.js
+          echo "Publicações no índice: $(grep -o '"id"' _site/dados/indice-tablatura.js | wc -l)"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

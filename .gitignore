@@ -1,0 +1,23 @@
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configurações e arquivos temporários de editores
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Dependências e saídas locais de build
+node_modules/
+dist/
+coverage/
+*.log
+dados/catalogo-tablatura.js
+
+# Configurações locais e segredos
+.env
+.env.*
+!.env.example

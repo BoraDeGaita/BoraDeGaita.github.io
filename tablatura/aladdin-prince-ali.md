@@ -1,0 +1,7 @@
+# Aladdin, Prince Ali
+
+```harmonicac
+5  5  -5  6  -6  6  -5  5
+4  5  6  -6  7  -6  6  5
+5  -5  6  5  -4  4  -3  4
+```

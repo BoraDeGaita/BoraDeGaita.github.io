@@ -39,11 +39,18 @@ jobs:
           python-version: "3.x"
       - name: Gerar catálogo de tablaturas
         run: python update.py
+      - name: Preparar arquivos do site
+        run: |
+          mkdir -p _site/dados
+          cp index.html estilo.css app.js modelo_musical.js logo.png _site/
+          cp -R tablatura _site/
+          cp dados/catalogo-tablatura.js _site/dados/
+          test -s _site/dados/catalogo-tablatura.js
+          echo "Publicações no catálogo: $(grep -o '"id"' _site/dados/catalogo-tablatura.js | wc -l)"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: '_site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
